@@ -36,17 +36,9 @@ class Authentication {
       }
       return null;
     } catch (e) {
-      (e);
-    }
-    return null;
-  }
-
-  Future<void> signOut() async {
-    try {
-      await GoogleSignIn.instance.signOut();
-      await _firebaseAuth.signOut();
-    } on GoogleSignInException catch (e) {
-      (e);
+      // Log the error for debugging
+      ('Google Sign-In Error: $e');
+      return null;
     }
   }
 }

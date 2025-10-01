@@ -53,10 +53,9 @@ class _LoginPageState extends State<LoginPage> {
       }
       // 2. Then, check the error code and show the error message.
       if (e.code == 'user-not-found') {
-        showErrorMessage("No user found for that email.");
+        showErrorMessage("No user found for that email."); // <--- This call
       } else if (e.code == 'wrong-password' || e.code == 'invalid-credential') {
-        showErrorMessage("Password Incorrect...!");
-      } else {
+        showErrorMessage("Password Incorrect...!"); //
         showErrorMessage(
           e.message ?? 'An unknown error occurred. Please try again.',
         );
@@ -96,6 +95,7 @@ class _LoginPageState extends State<LoginPage> {
     });
   }
 
+  // Signin with google account
   Future<void> signInWithGoogle() async {
     final auth = Authentication();
     await auth.initialize(); // Ensure initialized (from Authentication class)
@@ -225,7 +225,7 @@ class _LoginPageState extends State<LoginPage> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       SquareTile(
-                        onTap: () {},
+                        onTap: signInWithGoogle,
                         imagePath: 'assets/images/google.png',
                       ),
                       SizedBox(width: 10),

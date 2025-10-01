@@ -12,7 +12,20 @@
           "package_name": "com.example.register"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "813511932163-92qa31h3k91oo83geol5pre37k8b19aq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.register",
+            "certificate_hash": "838819e2f0707f973eadff4b51cedbcd04322e28"
+          }
+        },
+        {
+          "client_id": "813511932163-h5u1dmvuuccgai5nfakdppvhs022uq21.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyAc9kUwBfuC1TBo8iTWzwl2yQsArRVfibQ"
@@ -20,7 +33,19 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "813511932163-h5u1dmvuuccgai5nfakdppvhs022uq21.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "813511932163-e86mek9dggg0htvh61hs29h8pqgu4kbn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.register"
+              }
+            }
+          ]
         }
       }
     },
@@ -31,7 +56,20 @@
           "package_name": "com.register.app"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "813511932163-pk9an6d3p1b4a0nvvk74aolr5ojohlhb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.register.app",
+            "certificate_hash": "838819e2f0707f973eadff4b51cedbcd04322e28"
+          }
+        },
+        {
+          "client_id": "813511932163-h5u1dmvuuccgai5nfakdppvhs022uq21.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyAc9kUwBfuC1TBo8iTWzwl2yQsArRVfibQ"
@@ -39,7 +77,19 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "813511932163-h5u1dmvuuccgai5nfakdppvhs022uq21.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "813511932163-e86mek9dggg0htvh61hs29h8pqgu4kbn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.register"
+              }
+            }
+          ]
         }
       }
     }

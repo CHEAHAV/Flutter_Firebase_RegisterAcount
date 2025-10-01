@@ -71,6 +71,7 @@ class _RegisterPageState extends State<RegisterPage> {
     }
   }
 
+  // Signin with google account
   Future<void> signInWithGoogle() async {
     final auth = Authentication();
     await auth.initialize(); // Ensure initialized (from Authentication class)
@@ -224,7 +225,7 @@ class _RegisterPageState extends State<RegisterPage> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       SquareTile(
-                        onTap: () {},
+                        onTap: signInWithGoogle,
                         imagePath: 'assets/images/google.png',
                       ),
                       SizedBox(width: 10),
