@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "813511932163",
+    "project_id": "authtutorial-8eec2",
+    "storage_bucket": "authtutorial-8eec2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:813511932163:android:ee8e0f7756ebe458949136",
+        "android_client_info": {
+          "package_name": "com.example.register"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc9kUwBfuC1TBo8iTWzwl2yQsArRVfibQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:813511932163:android:359224c8a911fbff949136",
+        "android_client_info": {
+          "package_name": "com.register.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc9kUwBfuC1TBo8iTWzwl2yQsArRVfibQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
